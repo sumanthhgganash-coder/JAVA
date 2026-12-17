@@ -1,0 +1,23 @@
+ 9. Develop a Java program using an enumeration called Department containing CSE, ISE, ECE, and MECH. Accept a department name as input and display the selected department using valueOf().  
+
+import java.util.Scanner;
+
+enum Department
+{
+    CSE, ISE, ECE, MECH
+}
+
+class DepartmentDemo
+{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Department Name:");
+        String name = sc.nextLine();
+
+        Department d = Department.valueOf(name);
+
+        System.out.println("Selected Department: " + d);
+    }
+}

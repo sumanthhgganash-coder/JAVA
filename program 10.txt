@@ -1,0 +1,29 @@
+10. Develop a Java program to read the marks of three subjects as strings, convert them into wrapper objects, calculate the total and average using autoboxing/unboxing and display the result. 
+
+import java.util.Scanner;
+
+class MarksDemo
+{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+
+        String s1, s2, s3;
+
+        System.out.println("Enter marks of three subjects:");
+        s1 = sc.nextLine();
+        s2 = sc.nextLine();
+        s3 = sc.nextLine();
+
+        Integer m1 = Integer.valueOf(s1);
+        Integer m2 = Integer.valueOf(s2);
+        Integer m3 = Integer.valueOf(s3);
+
+        int total = m1 + m2 + m3;
+
+        double average = total / 3.0;
+
+        System.out.println("Total Marks = " + total);
+        System.out.println("Average Marks = " + average);
+    }
+}
